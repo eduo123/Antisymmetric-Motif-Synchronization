@@ -1,0 +1,115 @@
+{
+  "heads": {
+    "nl-0011": {
+      "scalp_indices_egi_1based": [
+        59,
+        71,
+        52
+      ]
+    },
+    "nl-0014": {
+      "scalp_indices_egi_1based": [
+        89,
+        75,
+        58
+      ]
+    },
+    "nl-0037": {
+      "scalp_indices_egi_1based": [
+        83,
+        72,
+        51
+      ]
+    },
+    "nl-0043": {
+      "scalp_indices_egi_1based": [
+        66,
+        71,
+        58
+      ]
+    },
+    "nl-0045": {
+      "scalp_indices_egi_1based": [
+        67,
+        66,
+        46
+      ]
+    },
+    "nl-0046": {
+      "scalp_indices_egi_1based": [
+        67,
+        70,
+        51
+      ]
+    },
+    "nl-0047": {
+      "scalp_indices_egi_1based": [
+        83,
+        70,
+        57
+      ]
+    },
+    "nl-0048": {
+      "scalp_indices_egi_1based": [
+        67,
+        71,
+        59
+      ]
+    },
+    "skeri0003": {
+      "scalp_indices_egi_1based": [
+        83,
+        71,
+        46
+      ]
+    },
+    "skeri0004": {
+      "scalp_indices_egi_1based": [
+        70,
+        75,
+        65
+      ]
+    }
+  },
+  "replicates_per_head": 40,
+  "seed": 3115724,
+  "bands": {
+    "alpha": [
+      6.0,
+      12.0,
+      8.0
+    ],
+    "beta": [
+      17.0,
+      24.0,
+      20.0
+    ]
+  },
+  "snrs": [
+    -25,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ],
+  "n_epochs": 15,
+  "fs_hz": 300,
+  "epoch_seconds": [
+    4,
+    2
+  ],
+  "file_sha256": {
+    "Dataset.zip": "7de7be4df1e9c52ca675ea8a0ae90d2ec47b78184677875453023bf093b621b5",
+    "NetTimeSeries_3Nodes.mat": "856aa71c4560a8fad2a98cfebea044523311dc754783eb42d170ce8f606b71d0"
+  },
+  "methods": [
+    "M_deb",
+    "abs_imCOH",
+    "wPLI",
+    "dwPLI",
+    "abs_PSI"
+  ]
+}
